@@ -14,9 +14,9 @@ brew install spring-labs-inc/tap/flightcheck
 "$(brew --prefix)/bin/flightcheck" --version
 ```
 
-The formula installs the exact verified `0.1.0` wheel from the immutable `v0.1.0` GitHub release, SHA-256 `3cc62c2ba5360d761aa532b614045cd5369e69cad9f8dba7c032f4e8124bfe54`, embedded source `ee869f9a3c03c8c048ad778d7465d9c31e70f970`. It uses Homebrew Python 3.13 in an isolated tool environment, macOS Git and the existing CLI setup engine. FSL-1.1-MIT notices are retained in the distribution and installed keg; see [LICENSE](LICENSE). This tap is not a Homebrew endorsement or a homebrew/core/cask submission. There are no bottles or additional formulae.
+The formula installs the exact verified `0.2.0` wheel from the [immutable GitHub release](https://github.com/spring-labs-inc/FlightCheck/releases/tag/v0.2.0), SHA-256 `4ed198aee9722e2b05395245d0b305fa05f3e8a9821821dea12b398327e3ff95`, embedded source `c09b3df8bfad933ae71abcdb56636b18c3e28dc3`. It uses Homebrew Python 3.13 in an isolated tool environment, macOS Git and the existing CLI setup engine. FSL-1.1-MIT notices are retained in the distribution and installed keg; see [LICENSE](LICENSE). This tap is not a Homebrew endorsement or a homebrew/core/cask submission. There are no bottles or additional formulae.
 
-The verified initial target is macOS 27.2.1/Apple silicon, Homebrew 7.0.13 and Python 3.13.18. The formula is macOS/arm64 only. Other platform/version combinations and clients are not qualified by this channel check.
+Clean install and upgrade were verified on macOS 27.2.1/Apple silicon, Homebrew 7.0.13 and Python 3.13.18 in isolated Homebrew prefixes using existing runtime dependencies. The formula is macOS/arm64 only. Other platform/version combinations and clients are not qualified by this channel check.
 
 ## Configure each project explicitly
 
@@ -26,6 +26,6 @@ Use the full `"$(brew --prefix)/bin/flightcheck"` path if the command is not on 
 
 ## Maintain the formula
 
-Use `brew update`, then the formula name `spring-labs-inc/tap/flightcheck` with `brew upgrade`, `brew reinstall` or `brew uninstall`. The verified `0.1.0` upgrade is a same-version no-op; cross-version updates are not qualified by that result. Global tool maintenance does not migrate or remove configured projects or their pinned workflow/runtime/evidence. Keep each project's selected Python installed; project migrations remain unsupported.
+Use `brew update`, then the formula name `spring-labs-inc/tap/flightcheck` with `brew upgrade`, `brew reinstall` or `brew uninstall`. The verified upgrade from `0.1.0` to `0.2.0` preserved the configured test project’s files and recorded FlightCheck version. Global tool maintenance does not migrate or remove configured projects or their pinned workflow/runtime/evidence. Keep each project's selected Python installed; project migrations remain unsupported.
 
 A later formula update requires a newly verified immutable release, synchronized version/source URL/SHA-256, retained FSL notices, scoped checks and independent review, and explicit publication authority. Never rebuild an already published release, retag it, or replace its assets. Report issues in [FlightCheck](https://github.com/spring-labs-inc/FlightCheck/issues).
